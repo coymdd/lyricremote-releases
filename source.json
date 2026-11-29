@@ -19,6 +19,15 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "0.151",
+          "buildVersion": "151",
+          "date": "2026-11-29T13:55:17+00:00",
+          "localizedDescription": "- 일본어 발음 줄 단어별 강조: 단어 싱크 가사에서 발음 줄(히라가나·로마자)이 줄 전체로만 밝아지던 것을, 원문 단어와 함께 단어별로 밝아지도록 바꿨습니다.",
+          "downloadURL": "https://github.com/coymdd/lyricremote-releases/releases/download/v0.151/LyricRemote.ipa",
+          "size": 21989157,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.150",
           "buildVersion": "150",
           "date": "2026-11-29T13:33:26+00:00",
@@ -406,11 +415,11 @@
           "NSLocalNetworkUsageDescription": "Studio Mac에 연결하고 같은 Wi-Fi의 Google Cast 기기에 가사 화면을 표시하기 위해 로컬 네트워크를 사용합니다."
         }
       },
-      "version": "0.150",
-      "versionDate": "2026-11-29T13:33:26+00:00",
-      "versionDescription": "- 일본어 발음 표시: 설정 → 가사·표시 → 표시에서 히라가나나 로마자를 고르면, 일본어 가사 아래에 읽는 법이 함께 나옵니다. 사전에 실린 읽기를 쓰기 때문에, 노래에서만 다르게 읽는 단어는 평소 읽기로 표시될 수 있습니다.\n- 다음 곡 미리 번역(준비): Studio Mac에서 들을 때 지금 곡의 번역이 끝나면 다음 곡을 미리 번역해 두어, 곡이 바뀌어도 번역을 기다리지 않게 합니다. Studio Mac 쪽 업데이트가 함께 필요하며, 그 전까지는 이전과 똑같이 동작합니다. 셔플이나 한 곡 반복일 때는 쉬고, 설정 → 번역·모델에서 끌 수 있습니다.",
-      "downloadURL": "https://github.com/coymdd/lyricremote-releases/releases/download/v0.150/LyricRemote.ipa",
-      "size": 21982844,
+      "version": "0.151",
+      "versionDate": "2026-11-29T13:55:17+00:00",
+      "versionDescription": "- 일본어 발음 줄 단어별 강조: 단어 싱크 가사에서 발음 줄(히라가나·로마자)이 줄 전체로만 밝아지던 것을, 원문 단어와 함께 단어별로 밝아지도록 바꿨습니다.",
+      "downloadURL": "https://github.com/coymdd/lyricremote-releases/releases/download/v0.151/LyricRemote.ipa",
+      "size": 21989157,
       "minOSVersion": "17.0"
     }
   ],

@@ -19,6 +19,15 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "0.153",
+          "buildVersion": "153",
+          "date": "2026-11-29T14:09:32+00:00",
+          "localizedDescription": "- 너비 조절 막대 버벅임 수정: 0.150 이후 재생 화면과 가사 사이의 너비 조절 막대를 끌 때 화면이 버벅이던 문제를 고쳤습니다. 끄는 동안에는 가사 줄바꿈을 유지하다가 손을 떼면 한 번에 맞추고, 화면을 그릴 때마다 하던 불필요한 계산도 줄였습니다.\n- 가운데 맞춤: 막대를 화면 가운데 가까이 끌면 가운데에 착 붙고, 막대가 밝아지며 가볍게 진동합니다. 재생 화면과 가사를 정확히 반반으로 나누기 쉬워졌습니다.",
+          "downloadURL": "https://github.com/coymdd/lyricremote-releases/releases/download/v0.153/LyricRemote.ipa",
+          "size": 22010197,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.152",
           "buildVersion": "152",
           "date": "2026-11-29T14:02:10+00:00",
@@ -424,11 +433,11 @@
           "NSLocalNetworkUsageDescription": "Studio Mac에 연결하고 같은 Wi-Fi의 Google Cast 기기에 가사 화면을 표시하기 위해 로컬 네트워크를 사용합니다."
         }
       },
-      "version": "0.152",
-      "versionDate": "2026-11-29T14:02:10+00:00",
-      "versionDescription": "- 발음을 단어 바로 아래에 표시: 발음이 가사 아래 별도 줄에 한꺼번에 나와 어느 단어의 발음인지 알기 어렵던 것을, Apple Music처럼 각 단어 바로 아래에 붙여 표시하도록 바꿨습니다. 줄이 넘어갈 때도 단어와 발음이 함께 넘어가고, 단어 싱크 가사에서는 둘이 같이 밝아집니다. 히라가나 모드에서는 送り仮名를 빼고 한자 아래에만 읽는 법을 붙입니다.",
-      "downloadURL": "https://github.com/coymdd/lyricremote-releases/releases/download/v0.152/LyricRemote.ipa",
-      "size": 22007779,
+      "version": "0.153",
+      "versionDate": "2026-11-29T14:09:32+00:00",
+      "versionDescription": "- 너비 조절 막대 버벅임 수정: 0.150 이후 재생 화면과 가사 사이의 너비 조절 막대를 끌 때 화면이 버벅이던 문제를 고쳤습니다. 끄는 동안에는 가사 줄바꿈을 유지하다가 손을 떼면 한 번에 맞추고, 화면을 그릴 때마다 하던 불필요한 계산도 줄였습니다.\n- 가운데 맞춤: 막대를 화면 가운데 가까이 끌면 가운데에 착 붙고, 막대가 밝아지며 가볍게 진동합니다. 재생 화면과 가사를 정확히 반반으로 나누기 쉬워졌습니다.",
+      "downloadURL": "https://github.com/coymdd/lyricremote-releases/releases/download/v0.153/LyricRemote.ipa",
+      "size": 22010197,
       "minOSVersion": "17.0"
     }
   ],

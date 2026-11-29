@@ -19,6 +19,15 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "0.157",
+          "buildVersion": "157",
+          "date": "2026-11-29T16:06:25+00:00",
+          "localizedDescription": "- 로마자 발음: Apple Music 가사의 로마자를 사전으로 직접 만들어서, 가사에서 다르게 읽는 단어가 틀리게 나왔습니다. 예를 들어 「あの娘」가 ano ko가 아니라 ano musume로 나왔습니다. 이제 Apple Music이 주는 발음을 그대로 써서 Apple Music 앱과 같게 나옵니다.\n- 저장된 Apple Music 가사: 발음 없이 저장된 Apple Music 가사는 다음에 재생할 때 발음이 들어 있는 가사로 한 번 새로 받아 옵니다. 번역은 그대로 다시 씁니다.\n- 다른 곳에서 가져온 가사: Apple Music 발음이 없는 가사도 「あの娘」「この娘」를 ko로 읽습니다.",
+          "downloadURL": "https://github.com/coymdd/lyricremote-releases/releases/download/v0.157/LyricRemote.ipa",
+          "size": 22024339,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.156",
           "buildVersion": "156",
           "date": "2026-11-29T14:53:13+00:00",
@@ -460,11 +469,11 @@
           "NSLocalNetworkUsageDescription": "Studio Mac에 연결하고 같은 Wi-Fi의 Google Cast 기기에 가사 화면을 표시하기 위해 로컬 네트워크를 사용합니다."
         }
       },
-      "version": "0.156",
-      "versionDate": "2026-11-29T14:53:13+00:00",
-      "versionDescription": "- Apple Music 가사 싱크: Apple Music 가사가 Apple Music 앱 화면보다 늦게 넘어가던 것을, 곡마다 들어 있는 앞부분 보정값을 반영해 같은 시점에 나오도록 고쳤습니다. 예를 들어 DAOKO「GAMEOVER」는 모든 줄이 약 0.4초 늦었습니다.\n- 저장된 Apple Music 가사: 이전 버전에서 저장한 Apple Music 가사는 처음 재생할 때 한 번 새로 받아 옵니다. 번역은 그대로 다시 씁니다.",
-      "downloadURL": "https://github.com/coymdd/lyricremote-releases/releases/download/v0.156/LyricRemote.ipa",
-      "size": 22014009,
+      "version": "0.157",
+      "versionDate": "2026-11-29T16:06:25+00:00",
+      "versionDescription": "- 로마자 발음: Apple Music 가사의 로마자를 사전으로 직접 만들어서, 가사에서 다르게 읽는 단어가 틀리게 나왔습니다. 예를 들어 「あの娘」가 ano ko가 아니라 ano musume로 나왔습니다. 이제 Apple Music이 주는 발음을 그대로 써서 Apple Music 앱과 같게 나옵니다.\n- 저장된 Apple Music 가사: 발음 없이 저장된 Apple Music 가사는 다음에 재생할 때 발음이 들어 있는 가사로 한 번 새로 받아 옵니다. 번역은 그대로 다시 씁니다.\n- 다른 곳에서 가져온 가사: Apple Music 발음이 없는 가사도 「あの娘」「この娘」를 ko로 읽습니다.",
+      "downloadURL": "https://github.com/coymdd/lyricremote-releases/releases/download/v0.157/LyricRemote.ipa",
+      "size": 22024339,
       "minOSVersion": "17.0"
     }
   ],

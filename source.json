@@ -19,6 +19,15 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "0.155",
+          "buildVersion": "155",
+          "date": "2026-11-29T14:36:31+00:00",
+          "localizedDescription": "- 너비 조절 중 줄바꿈: iPad와 펼친 화면에서 재생/가사 너비 막대를 끌 때 가사 줄바꿈이 손을 뗀 뒤에야 바뀌던 것을, 끄는 동안 바로 바뀌도록 고쳤습니다.\n- 가사 폭 확장: 가사가 오른쪽에 여백을 많이 남기고 일찍 줄을 바꾸던 것을, 오른쪽 위 버튼 끝(옆 버튼 줄이 있으면 그 바로 앞)까지 채우도록 넓혔습니다.",
+          "downloadURL": "https://github.com/coymdd/lyricremote-releases/releases/download/v0.155/LyricRemote.ipa",
+          "size": 22013134,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.154",
           "buildVersion": "154",
           "date": "2026-11-29T14:22:12+00:00",
@@ -442,11 +451,11 @@
           "NSLocalNetworkUsageDescription": "Studio Mac에 연결하고 같은 Wi-Fi의 Google Cast 기기에 가사 화면을 표시하기 위해 로컬 네트워크를 사용합니다."
         }
       },
-      "version": "0.154",
-      "versionDate": "2026-11-29T14:22:12+00:00",
-      "versionDescription": "- 번역 버튼 메뉴: 번역 버튼을 누르면 Apple Music처럼 ‘발음 가리기’와 ‘번역 가리기’가 나와 각각 끄고 켤 수 있습니다. 발음을 다시 켜면 마지막에 쓰던 히라가나·로마자 방식으로 돌아갑니다.\n- 발음 위치 수정: 단어 아래 발음이 글자보다 조금 앞에서 시작해 어긋나 보이던 것을, 각 단어의 첫 글자가 실제로 시작하는 위치에 맞췄습니다.\n- 가운데 맞춤 수정: 오른쪽 버튼 줄이 있을 때 너비 조절 막대가 화면 가운데가 아닌 곳에 붙던 것을, 화면 전체의 가운데에 붙도록 고쳤습니다.\n- 가사 흐림 가장자리 수정: 흐리게 보이는 가사가 가사 영역 가장자리에서 뚝 잘리던 것을 자연스럽게 퍼지도록 바꿨습니다.",
-      "downloadURL": "https://github.com/coymdd/lyricremote-releases/releases/download/v0.154/LyricRemote.ipa",
-      "size": 22014149,
+      "version": "0.155",
+      "versionDate": "2026-11-29T14:36:31+00:00",
+      "versionDescription": "- 너비 조절 중 줄바꿈: iPad와 펼친 화면에서 재생/가사 너비 막대를 끌 때 가사 줄바꿈이 손을 뗀 뒤에야 바뀌던 것을, 끄는 동안 바로 바뀌도록 고쳤습니다.\n- 가사 폭 확장: 가사가 오른쪽에 여백을 많이 남기고 일찍 줄을 바꾸던 것을, 오른쪽 위 버튼 끝(옆 버튼 줄이 있으면 그 바로 앞)까지 채우도록 넓혔습니다.",
+      "downloadURL": "https://github.com/coymdd/lyricremote-releases/releases/download/v0.155/LyricRemote.ipa",
+      "size": 22013134,
       "minOSVersion": "17.0"
     }
   ],

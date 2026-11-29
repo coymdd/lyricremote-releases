@@ -19,6 +19,15 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "0.156",
+          "buildVersion": "156",
+          "date": "2026-11-29T14:53:13+00:00",
+          "localizedDescription": "- Apple Music 가사 싱크: Apple Music 가사가 Apple Music 앱 화면보다 늦게 넘어가던 것을, 곡마다 들어 있는 앞부분 보정값을 반영해 같은 시점에 나오도록 고쳤습니다. 예를 들어 DAOKO「GAMEOVER」는 모든 줄이 약 0.4초 늦었습니다.\n- 저장된 Apple Music 가사: 이전 버전에서 저장한 Apple Music 가사는 처음 재생할 때 한 번 새로 받아 옵니다. 번역은 그대로 다시 씁니다.",
+          "downloadURL": "https://github.com/coymdd/lyricremote-releases/releases/download/v0.156/LyricRemote.ipa",
+          "size": 22014009,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.155",
           "buildVersion": "155",
           "date": "2026-11-29T14:36:31+00:00",
@@ -451,11 +460,11 @@
           "NSLocalNetworkUsageDescription": "Studio Mac에 연결하고 같은 Wi-Fi의 Google Cast 기기에 가사 화면을 표시하기 위해 로컬 네트워크를 사용합니다."
         }
       },
-      "version": "0.155",
-      "versionDate": "2026-11-29T14:36:31+00:00",
-      "versionDescription": "- 너비 조절 중 줄바꿈: iPad와 펼친 화면에서 재생/가사 너비 막대를 끌 때 가사 줄바꿈이 손을 뗀 뒤에야 바뀌던 것을, 끄는 동안 바로 바뀌도록 고쳤습니다.\n- 가사 폭 확장: 가사가 오른쪽에 여백을 많이 남기고 일찍 줄을 바꾸던 것을, 오른쪽 위 버튼 끝(옆 버튼 줄이 있으면 그 바로 앞)까지 채우도록 넓혔습니다.",
-      "downloadURL": "https://github.com/coymdd/lyricremote-releases/releases/download/v0.155/LyricRemote.ipa",
-      "size": 22013134,
+      "version": "0.156",
+      "versionDate": "2026-11-29T14:53:13+00:00",
+      "versionDescription": "- Apple Music 가사 싱크: Apple Music 가사가 Apple Music 앱 화면보다 늦게 넘어가던 것을, 곡마다 들어 있는 앞부분 보정값을 반영해 같은 시점에 나오도록 고쳤습니다. 예를 들어 DAOKO「GAMEOVER」는 모든 줄이 약 0.4초 늦었습니다.\n- 저장된 Apple Music 가사: 이전 버전에서 저장한 Apple Music 가사는 처음 재생할 때 한 번 새로 받아 옵니다. 번역은 그대로 다시 씁니다.",
+      "downloadURL": "https://github.com/coymdd/lyricremote-releases/releases/download/v0.156/LyricRemote.ipa",
+      "size": 22014009,
       "minOSVersion": "17.0"
     }
   ],

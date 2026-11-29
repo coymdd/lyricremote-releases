@@ -19,6 +19,15 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "0.152",
+          "buildVersion": "152",
+          "date": "2026-11-29T14:02:10+00:00",
+          "localizedDescription": "- 발음을 단어 바로 아래에 표시: 발음이 가사 아래 별도 줄에 한꺼번에 나와 어느 단어의 발음인지 알기 어렵던 것을, Apple Music처럼 각 단어 바로 아래에 붙여 표시하도록 바꿨습니다. 줄이 넘어갈 때도 단어와 발음이 함께 넘어가고, 단어 싱크 가사에서는 둘이 같이 밝아집니다. 히라가나 모드에서는 送り仮名를 빼고 한자 아래에만 읽는 법을 붙입니다.",
+          "downloadURL": "https://github.com/coymdd/lyricremote-releases/releases/download/v0.152/LyricRemote.ipa",
+          "size": 22007779,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.151",
           "buildVersion": "151",
           "date": "2026-11-29T13:55:17+00:00",
@@ -415,11 +424,11 @@
           "NSLocalNetworkUsageDescription": "Studio Mac에 연결하고 같은 Wi-Fi의 Google Cast 기기에 가사 화면을 표시하기 위해 로컬 네트워크를 사용합니다."
         }
       },
-      "version": "0.151",
-      "versionDate": "2026-11-29T13:55:17+00:00",
-      "versionDescription": "- 일본어 발음 줄 단어별 강조: 단어 싱크 가사에서 발음 줄(히라가나·로마자)이 줄 전체로만 밝아지던 것을, 원문 단어와 함께 단어별로 밝아지도록 바꿨습니다.",
-      "downloadURL": "https://github.com/coymdd/lyricremote-releases/releases/download/v0.151/LyricRemote.ipa",
-      "size": 21989157,
+      "version": "0.152",
+      "versionDate": "2026-11-29T14:02:10+00:00",
+      "versionDescription": "- 발음을 단어 바로 아래에 표시: 발음이 가사 아래 별도 줄에 한꺼번에 나와 어느 단어의 발음인지 알기 어렵던 것을, Apple Music처럼 각 단어 바로 아래에 붙여 표시하도록 바꿨습니다. 줄이 넘어갈 때도 단어와 발음이 함께 넘어가고, 단어 싱크 가사에서는 둘이 같이 밝아집니다. 히라가나 모드에서는 送り仮名를 빼고 한자 아래에만 읽는 법을 붙입니다.",
+      "downloadURL": "https://github.com/coymdd/lyricremote-releases/releases/download/v0.152/LyricRemote.ipa",
+      "size": 22007779,
       "minOSVersion": "17.0"
     }
   ],

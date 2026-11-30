@@ -19,6 +19,15 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "0.162",
+          "buildVersion": "162",
+          "date": "2026-11-30T02:14:29+00:00",
+          "localizedDescription": "- 일본어 발음: `散々！バッカだ`처럼 줄 중간에 `！` 같은 기호가 있으면 발음이 원문 아래에서 왼쪽으로 밀려 어긋나던 것을, 단어마다 자기 글자 아래에 오도록 고쳤습니다.\n- 번역과 발음 메뉴: 재생 중 메뉴가 비활성처럼 흐리게 보이고 터치가 잘 안 먹던 것을 고쳤습니다.",
+          "downloadURL": "https://github.com/coymdd/lyricremote-releases/releases/download/v0.162/LyricRemote.ipa",
+          "size": 26409168,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.161",
           "buildVersion": "161",
           "date": "2026-11-30T01:51:39+00:00",
@@ -505,11 +514,11 @@
           "NSLocalNetworkUsageDescription": "Studio Mac에 연결하고 같은 Wi-Fi의 Google Cast 기기에 가사 화면을 표시하기 위해 로컬 네트워크를 사용합니다."
         }
       },
-      "version": "0.161",
-      "versionDate": "2026-11-30T01:51:39+00:00",
-      "versionDescription": "- 일본어 가사 번역 개선(PLaMo 3 Translate 2B): 기존 보정은 직역투가 남거나, 자연스럽게 다듬는 과정에서 원문에 없는 말이 붙고 뉘앙스가 빠지는 경우가 있었습니다. 새 보정은 더 자연스러운 한국어로 옮기면서 원문의 뜻과 뉘앙스도 더 잘 지킵니다. 이전에 저장된 번역은 새로 번역됩니다.",
-      "downloadURL": "https://github.com/coymdd/lyricremote-releases/releases/download/v0.161/LyricRemote.ipa",
-      "size": 26406785,
+      "version": "0.162",
+      "versionDate": "2026-11-30T02:14:29+00:00",
+      "versionDescription": "- 일본어 발음: `散々！バッカだ`처럼 줄 중간에 `！` 같은 기호가 있으면 발음이 원문 아래에서 왼쪽으로 밀려 어긋나던 것을, 단어마다 자기 글자 아래에 오도록 고쳤습니다.\n- 번역과 발음 메뉴: 재생 중 메뉴가 비활성처럼 흐리게 보이고 터치가 잘 안 먹던 것을 고쳤습니다.",
+      "downloadURL": "https://github.com/coymdd/lyricremote-releases/releases/download/v0.162/LyricRemote.ipa",
+      "size": 26409168,
       "minOSVersion": "17.0"
     }
   ],

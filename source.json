@@ -19,6 +19,15 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "0.165",
+          "buildVersion": "165",
+          "date": "2026-11-30T04:51:07+00:00",
+          "localizedDescription": "- Apple Music 가사 줄 넘김: 0.164에서 단어 단위 Apple Music 가사의 다음 줄이 미리 강조돼도, 화면은 이전 줄의 마지막 단어가 끝날 때까지 넘어가지 않던 것을 고쳤습니다. 이제 줄이 바뀌면 화면도 함께 넘어갑니다. 듀엣처럼 목소리가 실제로 겹칠 때는 지금처럼 앞 줄을 보여 줍니다.",
+          "downloadURL": "https://github.com/coymdd/lyricremote-releases/releases/download/v0.165/LyricRemote.ipa",
+          "size": 26407949,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.164",
           "buildVersion": "164",
           "date": "2026-11-30T04:42:45+00:00",
@@ -532,11 +541,11 @@
           "NSLocalNetworkUsageDescription": "Studio Mac에 연결하고 같은 Wi-Fi의 Google Cast 기기에 가사 화면을 표시하기 위해 로컬 네트워크를 사용합니다."
         }
       },
-      "version": "0.164",
-      "versionDate": "2026-11-30T04:42:45+00:00",
-      "versionDescription": "- Apple Music 가사 줄 넘김: 단어 단위로 강조되는 Apple Music 가사(예: YOASOBI「咲き誇れ」, tuki.「騙シ愛」)에서 다음 줄로 넘어가는 시점이 Apple Music보다 0.3~0.5초 늦던 것을 맞췄습니다. 단어가 켜지는 시간은 0.163과 같습니다.\n- 저장된 Apple Music 가사: 이전 버전에서 저장한 Apple Music 가사는 처음 재생할 때 한 번 새로 받아 옵니다. 번역은 다시 하지 않고 그대로 씁니다.",
-      "downloadURL": "https://github.com/coymdd/lyricremote-releases/releases/download/v0.164/LyricRemote.ipa",
-      "size": 26407617,
+      "version": "0.165",
+      "versionDate": "2026-11-30T04:51:07+00:00",
+      "versionDescription": "- Apple Music 가사 줄 넘김: 0.164에서 단어 단위 Apple Music 가사의 다음 줄이 미리 강조돼도, 화면은 이전 줄의 마지막 단어가 끝날 때까지 넘어가지 않던 것을 고쳤습니다. 이제 줄이 바뀌면 화면도 함께 넘어갑니다. 듀엣처럼 목소리가 실제로 겹칠 때는 지금처럼 앞 줄을 보여 줍니다.",
+      "downloadURL": "https://github.com/coymdd/lyricremote-releases/releases/download/v0.165/LyricRemote.ipa",
+      "size": 26407949,
       "minOSVersion": "17.0"
     }
   ],

@@ -19,6 +19,15 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "0.166",
+          "buildVersion": "166",
+          "date": "2026-11-30T11:36:05+00:00",
+          "localizedDescription": "- 일본어 로마자 발음: ZUTOMAYO 「残機」처럼 Apple Music이 발음을 한 줄씩 밀려 보내는 곡에서, 각 줄 아래에 다음 줄의 발음이 나오던 문제를 고쳤습니다. 이제 발음이 원래 줄 아래에 표시됩니다.\n- 긴 가사 줄 잘림: 발음이 맞지 않는 긴 줄이 한 덩어리로 묶여 화면 오른쪽 밖으로 잘리던 문제를 고쳤습니다. 이런 줄은 사전 발음으로 대신 보여 주고 정상적으로 줄바꿈됩니다. 이미 저장된 가사도 다시 재생하면 고쳐집니다.",
+          "downloadURL": "https://github.com/coymdd/lyricremote-releases/releases/download/v0.166/LyricRemote.ipa",
+          "size": 26416384,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.165",
           "buildVersion": "165",
           "date": "2026-11-30T04:51:07+00:00",
@@ -541,11 +550,11 @@
           "NSLocalNetworkUsageDescription": "Studio Mac에 연결하고 같은 Wi-Fi의 Google Cast 기기에 가사 화면을 표시하기 위해 로컬 네트워크를 사용합니다."
         }
       },
-      "version": "0.165",
-      "versionDate": "2026-11-30T04:51:07+00:00",
-      "versionDescription": "- Apple Music 가사 줄 넘김: 0.164에서 단어 단위 Apple Music 가사의 다음 줄이 미리 강조돼도, 화면은 이전 줄의 마지막 단어가 끝날 때까지 넘어가지 않던 것을 고쳤습니다. 이제 줄이 바뀌면 화면도 함께 넘어갑니다. 듀엣처럼 목소리가 실제로 겹칠 때는 지금처럼 앞 줄을 보여 줍니다.",
-      "downloadURL": "https://github.com/coymdd/lyricremote-releases/releases/download/v0.165/LyricRemote.ipa",
-      "size": 26407949,
+      "version": "0.166",
+      "versionDate": "2026-11-30T11:36:05+00:00",
+      "versionDescription": "- 일본어 로마자 발음: ZUTOMAYO 「残機」처럼 Apple Music이 발음을 한 줄씩 밀려 보내는 곡에서, 각 줄 아래에 다음 줄의 발음이 나오던 문제를 고쳤습니다. 이제 발음이 원래 줄 아래에 표시됩니다.\n- 긴 가사 줄 잘림: 발음이 맞지 않는 긴 줄이 한 덩어리로 묶여 화면 오른쪽 밖으로 잘리던 문제를 고쳤습니다. 이런 줄은 사전 발음으로 대신 보여 주고 정상적으로 줄바꿈됩니다. 이미 저장된 가사도 다시 재생하면 고쳐집니다.",
+      "downloadURL": "https://github.com/coymdd/lyricremote-releases/releases/download/v0.166/LyricRemote.ipa",
+      "size": 26416384,
       "minOSVersion": "17.0"
     }
   ],

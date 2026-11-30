@@ -19,6 +19,15 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "0.161",
+          "buildVersion": "161",
+          "date": "2026-11-30T01:51:39+00:00",
+          "localizedDescription": "- 일본어 가사 번역 개선(PLaMo 3 Translate 2B): 기존 보정은 직역투가 남거나, 자연스럽게 다듬는 과정에서 원문에 없는 말이 붙고 뉘앙스가 빠지는 경우가 있었습니다. 새 보정은 더 자연스러운 한국어로 옮기면서 원문의 뜻과 뉘앙스도 더 잘 지킵니다. 이전에 저장된 번역은 새로 번역됩니다.",
+          "downloadURL": "https://github.com/coymdd/lyricremote-releases/releases/download/v0.161/LyricRemote.ipa",
+          "size": 26406785,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.160",
           "buildVersion": "160",
           "date": "2026-11-30T01:45:14+00:00",
@@ -496,11 +505,11 @@
           "NSLocalNetworkUsageDescription": "Studio Mac에 연결하고 같은 Wi-Fi의 Google Cast 기기에 가사 화면을 표시하기 위해 로컬 네트워크를 사용합니다."
         }
       },
-      "version": "0.160",
-      "versionDate": "2026-11-30T01:45:14+00:00",
-      "versionDescription": "- 오른쪽 줄 발음 정렬: 이중창처럼 오른쪽에 나오는 가사 줄에서 로마자 발음이 단어 아래가 아니라 오른쪽으로 쏠려 있었습니다. 이제 왼쪽 줄처럼 발음이 각 단어의 시작 글자 아래에서 시작합니다.",
-      "downloadURL": "https://github.com/coymdd/lyricremote-releases/releases/download/v0.160/LyricRemote.ipa",
-      "size": 22031998,
+      "version": "0.161",
+      "versionDate": "2026-11-30T01:51:39+00:00",
+      "versionDescription": "- 일본어 가사 번역 개선(PLaMo 3 Translate 2B): 기존 보정은 직역투가 남거나, 자연스럽게 다듬는 과정에서 원문에 없는 말이 붙고 뉘앙스가 빠지는 경우가 있었습니다. 새 보정은 더 자연스러운 한국어로 옮기면서 원문의 뜻과 뉘앙스도 더 잘 지킵니다. 이전에 저장된 번역은 새로 번역됩니다.",
+      "downloadURL": "https://github.com/coymdd/lyricremote-releases/releases/download/v0.161/LyricRemote.ipa",
+      "size": 26406785,
       "minOSVersion": "17.0"
     }
   ],

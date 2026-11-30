@@ -19,6 +19,15 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "0.163",
+          "buildVersion": "163",
+          "date": "2026-11-30T04:27:30+00:00",
+          "localizedDescription": "- Apple Music 가사 싱크: 0.156부터 단어 단위로 강조되는 Apple Music 가사(예: YOASOBI「咲き誇れ」, tuki.「騙シ愛」)가 노래보다 0.3~0.5초 빨리 넘어가던 문제를 고쳤습니다. 이제 원래 시간대로 나옵니다. 줄 단위 가사(예: DAOKO「GAMEOVER」)는 0.156에서 고친 그대로입니다.\n- 저장된 Apple Music 가사: 이전 버전에서 저장한 Apple Music 가사는 처음 재생할 때 한 번 새로 받아 옵니다. 번역은 다시 하지 않고 그대로 씁니다.",
+          "downloadURL": "https://github.com/coymdd/lyricremote-releases/releases/download/v0.163/LyricRemote.ipa",
+          "size": 26407112,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.162",
           "buildVersion": "162",
           "date": "2026-11-30T02:14:29+00:00",
@@ -514,11 +523,11 @@
           "NSLocalNetworkUsageDescription": "Studio Mac에 연결하고 같은 Wi-Fi의 Google Cast 기기에 가사 화면을 표시하기 위해 로컬 네트워크를 사용합니다."
         }
       },
-      "version": "0.162",
-      "versionDate": "2026-11-30T02:14:29+00:00",
-      "versionDescription": "- 일본어 발음: `散々！バッカだ`처럼 줄 중간에 `！` 같은 기호가 있으면 발음이 원문 아래에서 왼쪽으로 밀려 어긋나던 것을, 단어마다 자기 글자 아래에 오도록 고쳤습니다.\n- 번역과 발음 메뉴: 재생 중 메뉴가 비활성처럼 흐리게 보이고 터치가 잘 안 먹던 것을 고쳤습니다.",
-      "downloadURL": "https://github.com/coymdd/lyricremote-releases/releases/download/v0.162/LyricRemote.ipa",
-      "size": 26409168,
+      "version": "0.163",
+      "versionDate": "2026-11-30T04:27:30+00:00",
+      "versionDescription": "- Apple Music 가사 싱크: 0.156부터 단어 단위로 강조되는 Apple Music 가사(예: YOASOBI「咲き誇れ」, tuki.「騙シ愛」)가 노래보다 0.3~0.5초 빨리 넘어가던 문제를 고쳤습니다. 이제 원래 시간대로 나옵니다. 줄 단위 가사(예: DAOKO「GAMEOVER」)는 0.156에서 고친 그대로입니다.\n- 저장된 Apple Music 가사: 이전 버전에서 저장한 Apple Music 가사는 처음 재생할 때 한 번 새로 받아 옵니다. 번역은 다시 하지 않고 그대로 씁니다.",
+      "downloadURL": "https://github.com/coymdd/lyricremote-releases/releases/download/v0.163/LyricRemote.ipa",
+      "size": 26407112,
       "minOSVersion": "17.0"
     }
   ],

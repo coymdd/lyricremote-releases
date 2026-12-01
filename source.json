@@ -19,6 +19,15 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "0.175",
+          "buildVersion": "175",
+          "date": "2026-12-01T15:17:34+00:00",
+          "localizedDescription": "- Apple Music 가사의 줄 넘김을 Apple Music과 맞췄습니다. 일부 곡(예: Cö shu Nie의 「平和記念品ローソク贈呈」, King Gnu의 「白日」)에서 앱이 Apple Music보다 0.5~0.6초쯤 늦게 다음 줄로 넘어가던 문제를 고쳤습니다. 단어별 강조 시간은 그대로입니다.\n- 0.173에서 일부 줄 단위 가사의 시간을 다른 가사 제공처에 맞춰 당기던 잘못된 보정을 없앴습니다.",
+          "downloadURL": "https://github.com/coymdd/lyricremote-releases/releases/download/v0.175/LyricRemote.ipa",
+          "size": 26477311,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.173",
           "buildVersion": "173",
           "date": "2026-12-01T13:23:32+00:00",
@@ -613,11 +622,11 @@
           "NSLocalNetworkUsageDescription": "Studio Mac에 연결하고 같은 Wi-Fi의 Google Cast 기기에 가사 화면을 표시하기 위해 로컬 네트워크를 사용합니다."
         }
       },
-      "version": "0.173",
-      "versionDate": "2026-12-01T13:23:32+00:00",
-      "versionDescription": "- 일부 Apple Music 가사가 노래보다 늦게 나오던 문제를 고쳤습니다. 줄 단위로만 시간이 있는 Apple 가사(예: Cö shu Nie의 「平和記念品ローソク贈呈」)가 모든 줄에서 0.6초쯤 늦게 바뀌었는데, 이제 실제 노래에 맞춰 바뀝니다.",
-      "downloadURL": "https://github.com/coymdd/lyricremote-releases/releases/download/v0.173/LyricRemote.ipa",
-      "size": 26482539,
+      "version": "0.175",
+      "versionDate": "2026-12-01T15:17:34+00:00",
+      "versionDescription": "- Apple Music 가사의 줄 넘김을 Apple Music과 맞췄습니다. 일부 곡(예: Cö shu Nie의 「平和記念品ローソク贈呈」, King Gnu의 「白日」)에서 앱이 Apple Music보다 0.5~0.6초쯤 늦게 다음 줄로 넘어가던 문제를 고쳤습니다. 단어별 강조 시간은 그대로입니다.\n- 0.173에서 일부 줄 단위 가사의 시간을 다른 가사 제공처에 맞춰 당기던 잘못된 보정을 없앴습니다.",
+      "downloadURL": "https://github.com/coymdd/lyricremote-releases/releases/download/v0.175/LyricRemote.ipa",
+      "size": 26477311,
       "minOSVersion": "17.0"
     }
   ],

@@ -19,6 +19,15 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "0.169",
+          "buildVersion": "169",
+          "date": "2026-12-01T08:17:11+00:00",
+          "localizedDescription": "- Studio Mac 볼륨 조절 대상(MOTU·Dirac Live·Mac)을 눌러도 선택이 바로 바뀌지 않거나 이전 대상으로 되돌아가던 문제를 고쳤습니다. 이제 누르는 즉시 바뀌고, Studio Mac이 거절하면 원래 대상으로 돌아갑니다.",
+          "downloadURL": "https://github.com/coymdd/lyricremote-releases/releases/download/v0.169/LyricRemote.ipa",
+          "size": 26457942,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.168",
           "buildVersion": "168",
           "date": "2026-12-01T06:10:38+00:00",
@@ -568,11 +577,11 @@
           "NSLocalNetworkUsageDescription": "Studio Mac에 연결하고 같은 Wi-Fi의 Google Cast 기기에 가사 화면을 표시하기 위해 로컬 네트워크를 사용합니다."
         }
       },
-      "version": "0.168",
-      "versionDate": "2026-12-01T06:10:38+00:00",
-      "versionDescription": "- 아이폰·아이패드 볼륨의 dB 표시가 실제보다 훨씬 크게 나오던 문제를 고쳤습니다. 전에는 볼륨 절반이 −6 dB로 보였지만, 이제 Apple 볼륨 곡선대로 −31.8 dB처럼 표시합니다. 블루투스나 AirPlay로 나갈 때는 받는 기기가 자기 곡선을 쓰므로 ‘9/16’처럼 단계로 표시합니다.\n- Studio Mac 볼륨에서 MOTU 모니터, Dirac Live 출력, Mac 기본 출력 중 조절할 대상을 고를 수 있습니다. 볼륨 옆 버튼이나 설정의 출력 볼륨에서 바꾸며, 슬라이더 범위와 단위는 고른 대상에 맞춰집니다. Mac TV Lab 1.2.5 이상이 필요합니다.\n- Mac의 ‘이 Mac’ 볼륨은 출력 장치가 알려 주는 실제 dB로 표시합니다. dB를 알려 주지 않는 가상 장치는 %로 표시합니다.\n- Studio Mac 볼륨을 조절할 수 없을 때 영어 오류 대신 짧은 한국어 안내를 표시합니다.\n- Mac 앱에서 Studio Mac을 조절하는 동안 Mac의 시스템 볼륨이 함께 바뀌거나 MOTU 볼륨이 저절로 움직이던 문제를 고쳤습니다. Mac의 볼륨 키나 메뉴 막대 볼륨이 바뀌면 그 변화가 Studio Mac 볼륨으로 넘어가고 Mac 볼륨은 원래대로 되돌려졌습니다. Studio Mac에서 앱을 직접 쓸 때는 MOTU 변화가 다시 MOTU로 돌아가 볼륨이 엉뚱하게 움직일 수 있었습니다. 이제 Mac 볼륨은 Mac만 조절합니다.",
-      "downloadURL": "https://github.com/coymdd/lyricremote-releases/releases/download/v0.168/LyricRemote.ipa",
-      "size": 26457320,
+      "version": "0.169",
+      "versionDate": "2026-12-01T08:17:11+00:00",
+      "versionDescription": "- Studio Mac 볼륨 조절 대상(MOTU·Dirac Live·Mac)을 눌러도 선택이 바로 바뀌지 않거나 이전 대상으로 되돌아가던 문제를 고쳤습니다. 이제 누르는 즉시 바뀌고, Studio Mac이 거절하면 원래 대상으로 돌아갑니다.",
+      "downloadURL": "https://github.com/coymdd/lyricremote-releases/releases/download/v0.169/LyricRemote.ipa",
+      "size": 26457942,
       "minOSVersion": "17.0"
     }
   ],

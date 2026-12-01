@@ -19,6 +19,15 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "0.170",
+          "buildVersion": "170",
+          "date": "2026-12-01T11:32:48+00:00",
+          "localizedDescription": "- iPad·Duo에서 Music 앱과 나란히 띄웠을 때 재생바·재생 버튼·볼륨바 높이가 Music과 어긋나던 문제를 고쳤습니다. 이제 세 줄이 Music과 같은 높이에 놓입니다.\n- 현재 출력 레벨(dB)을 유리 모양 표시로 보여줍니다. 볼륨이 바뀌면 숫자가 시계처럼 자리마다 굴러 바뀝니다.\n- 막대형 iPhone과 반쯤 접은 Duo의 아래 버튼 줄은 볼륨 표시를 가운데에 두고 양쪽에 번역·재생 기기·가사만 보기·더 보기를 둡니다. 작은 창과 TV로 보내기는 더 보기 메뉴로 옮겼습니다.\n- iPad·Duo는 재생 기기 전환과 더 보기를 볼륨 표시 양옆으로 옮겼습니다.",
+          "downloadURL": "https://github.com/coymdd/lyricremote-releases/releases/download/v0.170/LyricRemote.ipa",
+          "size": 26474592,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.169",
           "buildVersion": "169",
           "date": "2026-12-01T08:17:11+00:00",
@@ -577,11 +586,11 @@
           "NSLocalNetworkUsageDescription": "Studio Mac에 연결하고 같은 Wi-Fi의 Google Cast 기기에 가사 화면을 표시하기 위해 로컬 네트워크를 사용합니다."
         }
       },
-      "version": "0.169",
-      "versionDate": "2026-12-01T08:17:11+00:00",
-      "versionDescription": "- Studio Mac 볼륨 조절 대상(MOTU·Dirac Live·Mac)을 눌러도 선택이 바로 바뀌지 않거나 이전 대상으로 되돌아가던 문제를 고쳤습니다. 이제 누르는 즉시 바뀌고, Studio Mac이 거절하면 원래 대상으로 돌아갑니다.",
-      "downloadURL": "https://github.com/coymdd/lyricremote-releases/releases/download/v0.169/LyricRemote.ipa",
-      "size": 26457942,
+      "version": "0.170",
+      "versionDate": "2026-12-01T11:32:48+00:00",
+      "versionDescription": "- iPad·Duo에서 Music 앱과 나란히 띄웠을 때 재생바·재생 버튼·볼륨바 높이가 Music과 어긋나던 문제를 고쳤습니다. 이제 세 줄이 Music과 같은 높이에 놓입니다.\n- 현재 출력 레벨(dB)을 유리 모양 표시로 보여줍니다. 볼륨이 바뀌면 숫자가 시계처럼 자리마다 굴러 바뀝니다.\n- 막대형 iPhone과 반쯤 접은 Duo의 아래 버튼 줄은 볼륨 표시를 가운데에 두고 양쪽에 번역·재생 기기·가사만 보기·더 보기를 둡니다. 작은 창과 TV로 보내기는 더 보기 메뉴로 옮겼습니다.\n- iPad·Duo는 재생 기기 전환과 더 보기를 볼륨 표시 양옆으로 옮겼습니다.",
+      "downloadURL": "https://github.com/coymdd/lyricremote-releases/releases/download/v0.170/LyricRemote.ipa",
+      "size": 26474592,
       "minOSVersion": "17.0"
     }
   ],

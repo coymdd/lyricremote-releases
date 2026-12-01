@@ -19,6 +19,15 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "0.173",
+          "buildVersion": "173",
+          "date": "2026-12-01T13:23:32+00:00",
+          "localizedDescription": "- 일부 Apple Music 가사가 노래보다 늦게 나오던 문제를 고쳤습니다. 줄 단위로만 시간이 있는 Apple 가사(예: Cö shu Nie의 「平和記念品ローソク贈呈」)가 모든 줄에서 0.6초쯤 늦게 바뀌었는데, 이제 실제 노래에 맞춰 바뀝니다.",
+          "downloadURL": "https://github.com/coymdd/lyricremote-releases/releases/download/v0.173/LyricRemote.ipa",
+          "size": 26482539,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.172",
           "buildVersion": "172",
           "date": "2026-12-01T12:36:50+00:00",
@@ -604,11 +613,11 @@
           "NSLocalNetworkUsageDescription": "Studio Mac에 연결하고 같은 Wi-Fi의 Google Cast 기기에 가사 화면을 표시하기 위해 로컬 네트워크를 사용합니다."
         }
       },
-      "version": "0.172",
-      "versionDate": "2026-12-01T12:36:50+00:00",
-      "versionDescription": "- Studio Mac 볼륨에서 Mac과 Dirac Live를 오가며 바꿀 때, 바꾼 대상이 잠깐 원래대로 돌아갔다가 다시 바뀌거나 아예 안 바뀌던 문제를 고쳤습니다. 전환 전에 보낸 볼륨 조회·조절 응답이 늦게 도착해 선택을 되돌리던 것이 원인이었고, 이제 빠르게 여러 번 눌러도 마지막에 고른 대상으로 맞춰집니다.\n- 대상을 바꾸는 사이 움직인 볼륨이 이전 출력에 적용되지 않고 새로 고른 출력에 적용됩니다.",
-      "downloadURL": "https://github.com/coymdd/lyricremote-releases/releases/download/v0.172/LyricRemote.ipa",
-      "size": 26477762,
+      "version": "0.173",
+      "versionDate": "2026-12-01T13:23:32+00:00",
+      "versionDescription": "- 일부 Apple Music 가사가 노래보다 늦게 나오던 문제를 고쳤습니다. 줄 단위로만 시간이 있는 Apple 가사(예: Cö shu Nie의 「平和記念品ローソク贈呈」)가 모든 줄에서 0.6초쯤 늦게 바뀌었는데, 이제 실제 노래에 맞춰 바뀝니다.",
+      "downloadURL": "https://github.com/coymdd/lyricremote-releases/releases/download/v0.173/LyricRemote.ipa",
+      "size": 26482539,
       "minOSVersion": "17.0"
     }
   ],

@@ -19,6 +19,15 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "0.172",
+          "buildVersion": "172",
+          "date": "2026-12-01T12:36:50+00:00",
+          "localizedDescription": "- Studio Mac 볼륨에서 Mac과 Dirac Live를 오가며 바꿀 때, 바꾼 대상이 잠깐 원래대로 돌아갔다가 다시 바뀌거나 아예 안 바뀌던 문제를 고쳤습니다. 전환 전에 보낸 볼륨 조회·조절 응답이 늦게 도착해 선택을 되돌리던 것이 원인이었고, 이제 빠르게 여러 번 눌러도 마지막에 고른 대상으로 맞춰집니다.\n- 대상을 바꾸는 사이 움직인 볼륨이 이전 출력에 적용되지 않고 새로 고른 출력에 적용됩니다.",
+          "downloadURL": "https://github.com/coymdd/lyricremote-releases/releases/download/v0.172/LyricRemote.ipa",
+          "size": 26477762,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.171",
           "buildVersion": "171",
           "date": "2026-12-01T12:08:46+00:00",
@@ -595,11 +604,11 @@
           "NSLocalNetworkUsageDescription": "Studio Mac에 연결하고 같은 Wi-Fi의 Google Cast 기기에 가사 화면을 표시하기 위해 로컬 네트워크를 사용합니다."
         }
       },
-      "version": "0.171",
-      "versionDate": "2026-12-01T12:08:46+00:00",
-      "versionDescription": "- Duo에서 Music 앱과 나란히 띄웠을 때 Lyric Remote의 재생바·재생 버튼·볼륨바가 Music보다 조금 위에 놓이던 문제를 고쳤습니다. 이제 iPad와 Duo 모두 Music과 같은 높이에 놓입니다.\n- 볼륨 레벨(dB) 표시를 누르면 음소거를 켜고 끕니다. 음소거 중에는 레벨 대신 \"음소거\"가 보입니다.",
-      "downloadURL": "https://github.com/coymdd/lyricremote-releases/releases/download/v0.171/LyricRemote.ipa",
-      "size": 26476652,
+      "version": "0.172",
+      "versionDate": "2026-12-01T12:36:50+00:00",
+      "versionDescription": "- Studio Mac 볼륨에서 Mac과 Dirac Live를 오가며 바꿀 때, 바꾼 대상이 잠깐 원래대로 돌아갔다가 다시 바뀌거나 아예 안 바뀌던 문제를 고쳤습니다. 전환 전에 보낸 볼륨 조회·조절 응답이 늦게 도착해 선택을 되돌리던 것이 원인이었고, 이제 빠르게 여러 번 눌러도 마지막에 고른 대상으로 맞춰집니다.\n- 대상을 바꾸는 사이 움직인 볼륨이 이전 출력에 적용되지 않고 새로 고른 출력에 적용됩니다.",
+      "downloadURL": "https://github.com/coymdd/lyricremote-releases/releases/download/v0.172/LyricRemote.ipa",
+      "size": 26477762,
       "minOSVersion": "17.0"
     }
   ],

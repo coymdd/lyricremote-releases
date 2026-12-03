@@ -19,6 +19,15 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "0.178",
+          "buildVersion": "178",
+          "date": "2026-12-03T09:22:35+00:00",
+          "localizedDescription": "- 0.176~0.177에서 iPad 전체 화면 볼륨바가 일반 화면보다 훨씬 좁고 위치도 달랐습니다. 이제 일반 화면과 같은 폭과 높이에 있어서 전체 화면을 켜고 꺼도 볼륨바와 아래 버튼 줄이 같은 자리에 있습니다.",
+          "downloadURL": "https://github.com/coymdd/lyricremote-releases/releases/download/v0.178/LyricRemote.ipa",
+          "size": 26482712,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.177",
           "buildVersion": "177",
           "date": "2026-12-03T09:08:57+00:00",
@@ -640,11 +649,11 @@
           "NSLocalNetworkUsageDescription": "Studio Mac에 연결하고 같은 Wi-Fi의 Google Cast 기기에 가사 화면을 표시하기 위해 로컬 네트워크를 사용합니다."
         }
       },
-      "version": "0.177",
-      "versionDate": "2026-12-03T09:08:57+00:00",
-      "versionDescription": "- 0.176에서는 전체 화면에 볼륨바만 남아 재생 기기 전환이나 음소거를 하려면 전체 화면을 닫아야 했습니다. 이제 Studio Mac의 MOTU·Dirac Live 볼륨을 조절하는 동안 볼륨바 아래 버튼 줄(재생 기기 전환, 출력 레벨, 더 보기)도 함께 남습니다.",
-      "downloadURL": "https://github.com/coymdd/lyricremote-releases/releases/download/v0.177/LyricRemote.ipa",
-      "size": 26481377,
+      "version": "0.178",
+      "versionDate": "2026-12-03T09:22:35+00:00",
+      "versionDescription": "- 0.176~0.177에서 iPad 전체 화면 볼륨바가 일반 화면보다 훨씬 좁고 위치도 달랐습니다. 이제 일반 화면과 같은 폭과 높이에 있어서 전체 화면을 켜고 꺼도 볼륨바와 아래 버튼 줄이 같은 자리에 있습니다.",
+      "downloadURL": "https://github.com/coymdd/lyricremote-releases/releases/download/v0.178/LyricRemote.ipa",
+      "size": 26482712,
       "minOSVersion": "17.0"
     }
   ],

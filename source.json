@@ -19,6 +19,15 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "0.176",
+          "buildVersion": "176",
+          "date": "2026-12-03T09:00:03+00:00",
+          "localizedDescription": "- 가사를 전체 화면으로 볼 때 볼륨바까지 사라져서 MOTU나 Dirac Live 볼륨을 바꾸려면 전체 화면을 닫아야 했습니다. 이제 Studio Mac을 조절하면서 볼륨 대상이 MOTU나 Dirac Live이면 전체 화면 아래에 볼륨바가 남습니다. Mac 시스템 출력이나 이 기기를 조절할 때는 예전처럼 숨깁니다.",
+          "downloadURL": "https://github.com/coymdd/lyricremote-releases/releases/download/v0.176/LyricRemote.ipa",
+          "size": 26481345,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.175",
           "buildVersion": "175",
           "date": "2026-12-01T15:17:34+00:00",
@@ -622,11 +631,11 @@
           "NSLocalNetworkUsageDescription": "Studio Mac에 연결하고 같은 Wi-Fi의 Google Cast 기기에 가사 화면을 표시하기 위해 로컬 네트워크를 사용합니다."
         }
       },
-      "version": "0.175",
-      "versionDate": "2026-12-01T15:17:34+00:00",
-      "versionDescription": "- Apple Music 가사의 줄 넘김을 Apple Music과 맞췄습니다. 일부 곡(예: Cö shu Nie의 「平和記念品ローソク贈呈」, King Gnu의 「白日」)에서 앱이 Apple Music보다 0.5~0.6초쯤 늦게 다음 줄로 넘어가던 문제를 고쳤습니다. 단어별 강조 시간은 그대로입니다.\n- 0.173에서 일부 줄 단위 가사의 시간을 다른 가사 제공처에 맞춰 당기던 잘못된 보정을 없앴습니다.",
-      "downloadURL": "https://github.com/coymdd/lyricremote-releases/releases/download/v0.175/LyricRemote.ipa",
-      "size": 26477311,
+      "version": "0.176",
+      "versionDate": "2026-12-03T09:00:03+00:00",
+      "versionDescription": "- 가사를 전체 화면으로 볼 때 볼륨바까지 사라져서 MOTU나 Dirac Live 볼륨을 바꾸려면 전체 화면을 닫아야 했습니다. 이제 Studio Mac을 조절하면서 볼륨 대상이 MOTU나 Dirac Live이면 전체 화면 아래에 볼륨바가 남습니다. Mac 시스템 출력이나 이 기기를 조절할 때는 예전처럼 숨깁니다.",
+      "downloadURL": "https://github.com/coymdd/lyricremote-releases/releases/download/v0.176/LyricRemote.ipa",
+      "size": 26481345,
       "minOSVersion": "17.0"
     }
   ],

@@ -19,6 +19,15 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "0.181",
+          "buildVersion": "181",
+          "date": "2026-12-04T05:34:19+00:00",
+          "localizedDescription": "- 아티스트가 한국어로 태그된 일본 곡(요루시카, 에메, 방과 후 티타임 등)에서 가사를 더 잘 찾습니다. 「NO, Thank You!」, 「ごはんはおかず」, 「U&I」, 「冬眠」, 「前世」처럼 못 찾거나 Apple 가사 하나만 나오던 곡도 이제 여러 가사가 나옵니다.\n- 곡을 빨리 넘길 때 Apple 곡 정보 조회가 막혀서 가사를 못 찾던 문제를 줄였습니다.\n- 라이브 버전이나 반주(Instrumental) 가사가 원곡에 잘못 붙지 않습니다.\n- 단어 단위 가사가 Apple 가사와 줄 시간이 크게 어긋나면 Apple 가사를 먼저 보여 줍니다.",
+          "downloadURL": "https://github.com/coymdd/lyricremote-releases/releases/download/v0.181/LyricRemote.ipa",
+          "size": 26500764,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.179",
           "buildVersion": "179",
           "date": "2026-12-03T12:31:48+00:00",
@@ -658,11 +667,11 @@
           "NSLocalNetworkUsageDescription": "Studio Mac에 연결하고 같은 Wi-Fi의 Google Cast 기기에 가사 화면을 표시하기 위해 로컬 네트워크를 사용합니다."
         }
       },
-      "version": "0.179",
-      "versionDate": "2026-12-03T12:31:48+00:00",
-      "versionDescription": "- 막 나온 앨범(예: DAOKO 『BIRTH IN BLUE』)에서 NetEase 가사 줄이 몇 초씩 어긋나게 넘어갔습니다. 같은 곡의 제대로 맞춰진 가사가 있으면 이제 그쪽을 먼저 골라 보여 줍니다.",
-      "downloadURL": "https://github.com/coymdd/lyricremote-releases/releases/download/v0.179/LyricRemote.ipa",
-      "size": 26485426,
+      "version": "0.181",
+      "versionDate": "2026-12-04T05:34:19+00:00",
+      "versionDescription": "- 아티스트가 한국어로 태그된 일본 곡(요루시카, 에메, 방과 후 티타임 등)에서 가사를 더 잘 찾습니다. 「NO, Thank You!」, 「ごはんはおかず」, 「U&I」, 「冬眠」, 「前世」처럼 못 찾거나 Apple 가사 하나만 나오던 곡도 이제 여러 가사가 나옵니다.\n- 곡을 빨리 넘길 때 Apple 곡 정보 조회가 막혀서 가사를 못 찾던 문제를 줄였습니다.\n- 라이브 버전이나 반주(Instrumental) 가사가 원곡에 잘못 붙지 않습니다.\n- 단어 단위 가사가 Apple 가사와 줄 시간이 크게 어긋나면 Apple 가사를 먼저 보여 줍니다.",
+      "downloadURL": "https://github.com/coymdd/lyricremote-releases/releases/download/v0.181/LyricRemote.ipa",
+      "size": 26500764,
       "minOSVersion": "17.0"
     }
   ],

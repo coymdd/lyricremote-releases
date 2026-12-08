@@ -19,6 +19,15 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "0.185",
+          "buildVersion": "185",
+          "date": "2026-12-08T13:36:20+00:00",
+          "localizedDescription": "- 블루투스 이어폰(AirPods 등)이나 USB-C 유선 이어폰을 쓸 때 볼륨이 dB 대신 '8/16' 같은 단계로 나오던 문제를 고쳤습니다. 이제 AirPlay·CarPlay로 내보낼 때만 단계로 표시되고, 나머지는 모두 dB로 보입니다. 출력 기기를 바꾸는 순간 표시가 잠깐 단계로 바뀐 채 남던 현상도 함께 고쳤습니다.",
+          "downloadURL": "https://github.com/coymdd/lyricremote-releases/releases/download/v0.185/LyricRemote.ipa",
+          "size": 26663500,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.184",
           "buildVersion": "184",
           "date": "2026-12-08T09:19:37+00:00",
@@ -694,11 +703,11 @@
           "NSLocalNetworkUsageDescription": "Studio Mac에 연결하고 같은 Wi-Fi의 Google Cast 기기에 가사 화면을 표시하기 위해 로컬 네트워크를 사용합니다."
         }
       },
-      "version": "0.184",
-      "versionDate": "2026-12-08T09:19:37+00:00",
-      "versionDescription": "- 일본어 가사 특화 번역(PLaMo 2B) 단어집에서 사전식 풀이로 적혀 가사에 어색하게 들어가던 뜻 67개를 짧고 자연스러운 말로 바꿨습니다(예: 耳年増 → '귀동냥 박사', 怒りん坊 → '성질쟁이'). 이 버전으로 처음 번역하는 곡부터 적용됩니다.",
-      "downloadURL": "https://github.com/coymdd/lyricremote-releases/releases/download/v0.184/LyricRemote.ipa",
-      "size": 26664827,
+      "version": "0.185",
+      "versionDate": "2026-12-08T13:36:20+00:00",
+      "versionDescription": "- 블루투스 이어폰(AirPods 등)이나 USB-C 유선 이어폰을 쓸 때 볼륨이 dB 대신 '8/16' 같은 단계로 나오던 문제를 고쳤습니다. 이제 AirPlay·CarPlay로 내보낼 때만 단계로 표시되고, 나머지는 모두 dB로 보입니다. 출력 기기를 바꾸는 순간 표시가 잠깐 단계로 바뀐 채 남던 현상도 함께 고쳤습니다.",
+      "downloadURL": "https://github.com/coymdd/lyricremote-releases/releases/download/v0.185/LyricRemote.ipa",
+      "size": 26663500,
       "minOSVersion": "17.0"
     }
   ],

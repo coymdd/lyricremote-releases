@@ -19,6 +19,15 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "0.184",
+          "buildVersion": "184",
+          "date": "2026-12-08T09:19:37+00:00",
+          "localizedDescription": "- 일본어 가사 특화 번역(PLaMo 2B) 단어집에서 사전식 풀이로 적혀 가사에 어색하게 들어가던 뜻 67개를 짧고 자연스러운 말로 바꿨습니다(예: 耳年増 → '귀동냥 박사', 怒りん坊 → '성질쟁이'). 이 버전으로 처음 번역하는 곡부터 적용됩니다.",
+          "downloadURL": "https://github.com/coymdd/lyricremote-releases/releases/download/v0.184/LyricRemote.ipa",
+          "size": 26664827,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.183",
           "buildVersion": "183",
           "date": "2026-12-08T06:20:58+00:00",
@@ -685,11 +694,11 @@
           "NSLocalNetworkUsageDescription": "Studio Mac에 연결하고 같은 Wi-Fi의 Google Cast 기기에 가사 화면을 표시하기 위해 로컬 네트워크를 사용합니다."
         }
       },
-      "version": "0.183",
-      "versionDate": "2026-12-08T06:20:58+00:00",
-      "versionDescription": "- 일본어 가사 특화 번역(PLaMo 2B)의 단어집을 넓혔습니다. 耳年増처럼 드물게 나오는 명사 4천여 개를 더해, 모델이 뜻을 추측하다 틀리던 경우를 줄였습니다.\n- 단어가 더 긴 낱말 속에 우연히 들어 있을 때 잘못 적용되던 문제를 고쳤습니다(예: 大切に의 切に를 '간절히'로, ハガキ의 ガキ를 '꼬맹이'로 옮기던 경우). 이 버전으로 처음 번역하는 곡부터 적용됩니다.",
-      "downloadURL": "https://github.com/coymdd/lyricremote-releases/releases/download/v0.183/LyricRemote.ipa",
-      "size": 26665070,
+      "version": "0.184",
+      "versionDate": "2026-12-08T09:19:37+00:00",
+      "versionDescription": "- 일본어 가사 특화 번역(PLaMo 2B) 단어집에서 사전식 풀이로 적혀 가사에 어색하게 들어가던 뜻 67개를 짧고 자연스러운 말로 바꿨습니다(예: 耳年増 → '귀동냥 박사', 怒りん坊 → '성질쟁이'). 이 버전으로 처음 번역하는 곡부터 적용됩니다.",
+      "downloadURL": "https://github.com/coymdd/lyricremote-releases/releases/download/v0.184/LyricRemote.ipa",
+      "size": 26664827,
       "minOSVersion": "17.0"
     }
   ],

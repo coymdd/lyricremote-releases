@@ -19,6 +19,15 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "0.186",
+          "buildVersion": "186",
+          "date": "2026-12-08T13:51:26+00:00",
+          "localizedDescription": "로마자 발음을 켠 일본어 곡(咲き誇れ, 馴れ合いサーブ 등)에서 번역은 단어별로 켜지는데 원문과 발음은 여러 단어가 한꺼번에 켜지던 문제를 고쳤습니다. 이제 발음이 붙어서 한 덩어리로 보이는 부분도 단어마다 부르는 순간에 맞춰 강조됩니다.",
+          "downloadURL": "https://github.com/coymdd/lyricremote-releases/releases/download/v0.186/LyricRemote.ipa",
+          "size": 26668868,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.185",
           "buildVersion": "185",
           "date": "2026-12-08T13:36:20+00:00",
@@ -703,11 +712,11 @@
           "NSLocalNetworkUsageDescription": "Studio Mac에 연결하고 같은 Wi-Fi의 Google Cast 기기에 가사 화면을 표시하기 위해 로컬 네트워크를 사용합니다."
         }
       },
-      "version": "0.185",
-      "versionDate": "2026-12-08T13:36:20+00:00",
-      "versionDescription": "- 블루투스 이어폰(AirPods 등)이나 USB-C 유선 이어폰을 쓸 때 볼륨이 dB 대신 '8/16' 같은 단계로 나오던 문제를 고쳤습니다. 이제 AirPlay·CarPlay로 내보낼 때만 단계로 표시되고, 나머지는 모두 dB로 보입니다. 출력 기기를 바꾸는 순간 표시가 잠깐 단계로 바뀐 채 남던 현상도 함께 고쳤습니다.",
-      "downloadURL": "https://github.com/coymdd/lyricremote-releases/releases/download/v0.185/LyricRemote.ipa",
-      "size": 26663500,
+      "version": "0.186",
+      "versionDate": "2026-12-08T13:51:26+00:00",
+      "versionDescription": "로마자 발음을 켠 일본어 곡(咲き誇れ, 馴れ合いサーブ 등)에서 번역은 단어별로 켜지는데 원문과 발음은 여러 단어가 한꺼번에 켜지던 문제를 고쳤습니다. 이제 발음이 붙어서 한 덩어리로 보이는 부분도 단어마다 부르는 순간에 맞춰 강조됩니다.",
+      "downloadURL": "https://github.com/coymdd/lyricremote-releases/releases/download/v0.186/LyricRemote.ipa",
+      "size": 26668868,
       "minOSVersion": "17.0"
     }
   ],

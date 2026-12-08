@@ -19,6 +19,15 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "0.182",
+          "buildVersion": "182",
+          "date": "2026-12-08T02:47:11+00:00",
+          "localizedDescription": "- 일본어 가사 특화 번역(PLaMo 2B)에서 드문 명사의 뜻을 잘못 옮기거나 빠뜨리던 문제를 줄였습니다. 이제 가사 속 드문 명사는 단어집의 뜻을 참고해 번역하고, 그 단어가 들어 있는 줄만 다시 번역합니다. 이 버전으로 처음 번역하는 곡부터 적용됩니다.",
+          "downloadURL": "https://github.com/coymdd/lyricremote-releases/releases/download/v0.182/LyricRemote.ipa",
+          "size": 26602985,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.181",
           "buildVersion": "181",
           "date": "2026-12-04T05:34:19+00:00",
@@ -667,11 +676,11 @@
           "NSLocalNetworkUsageDescription": "Studio Mac에 연결하고 같은 Wi-Fi의 Google Cast 기기에 가사 화면을 표시하기 위해 로컬 네트워크를 사용합니다."
         }
       },
-      "version": "0.181",
-      "versionDate": "2026-12-04T05:34:19+00:00",
-      "versionDescription": "- 아티스트가 한국어로 태그된 일본 곡(요루시카, 에메, 방과 후 티타임 등)에서 가사를 더 잘 찾습니다. 「NO, Thank You!」, 「ごはんはおかず」, 「U&I」, 「冬眠」, 「前世」처럼 못 찾거나 Apple 가사 하나만 나오던 곡도 이제 여러 가사가 나옵니다.\n- 곡을 빨리 넘길 때 Apple 곡 정보 조회가 막혀서 가사를 못 찾던 문제를 줄였습니다.\n- 라이브 버전이나 반주(Instrumental) 가사가 원곡에 잘못 붙지 않습니다.\n- 단어 단위 가사가 Apple 가사와 줄 시간이 크게 어긋나면 Apple 가사를 먼저 보여 줍니다.",
-      "downloadURL": "https://github.com/coymdd/lyricremote-releases/releases/download/v0.181/LyricRemote.ipa",
-      "size": 26500764,
+      "version": "0.182",
+      "versionDate": "2026-12-08T02:47:11+00:00",
+      "versionDescription": "- 일본어 가사 특화 번역(PLaMo 2B)에서 드문 명사의 뜻을 잘못 옮기거나 빠뜨리던 문제를 줄였습니다. 이제 가사 속 드문 명사는 단어집의 뜻을 참고해 번역하고, 그 단어가 들어 있는 줄만 다시 번역합니다. 이 버전으로 처음 번역하는 곡부터 적용됩니다.",
+      "downloadURL": "https://github.com/coymdd/lyricremote-releases/releases/download/v0.182/LyricRemote.ipa",
+      "size": 26602985,
       "minOSVersion": "17.0"
     }
   ],

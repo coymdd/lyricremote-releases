@@ -19,6 +19,15 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "0.189",
+          "buildVersion": "189",
+          "date": "2026-12-09T17:44:29+00:00",
+          "localizedDescription": "- 예전에는 찾아지던 가사가 지금은 안 찾아지던 문제를 고쳤습니다. 이 기기에 저장된 Apple Music 외 가사 239곡을 지금 검색으로 다시 찾아 보며 원인을 확인했습니다.\n  - Kugou 검색이 이번 달부터 어떤 곡이든 결과를 돌려주지 않아, Kugou에서만 있던 가사가 사라졌습니다. 다른 Kugou 검색 주소로 옮겨 다시 찾습니다.\n  - 리마스터판이나 \"2024 ver.\" 표기만 다르고 길이가 같은 곡(3초 이내)의 가사를 다른 판으로 보고 버리던 문제를 고쳤습니다. 라이브·리믹스·연주판이나 길이가 다른 판은 지금처럼 걸러냅니다.\n- 저장되지 않은 곡에서 Apple Music 가사를 찾으면, 다른 가사 제공처의 검색이 끝나기를 기다리지 않고 바로 보여 줍니다.",
+          "downloadURL": "https://github.com/coymdd/lyricremote-releases/releases/download/v0.189/LyricRemote.ipa",
+          "size": 26675163,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.188",
           "buildVersion": "188",
           "date": "2026-12-09T11:53:31+00:00",
@@ -730,11 +739,11 @@
           "NSLocalNetworkUsageDescription": "Studio Mac에 연결하고 같은 Wi-Fi의 Google Cast 기기에 가사 화면을 표시하기 위해 로컬 네트워크를 사용합니다."
         }
       },
-      "version": "0.188",
-      "versionDate": "2026-12-09T11:53:31+00:00",
-      "versionDescription": "- Mac TV Lab(Studio Mac)에 연결했을 때 볼륨바 오른쪽 출력 선택 메뉴(MOTU·Dirac Live·Mac)를 열면 메뉴 전체가 비활성화된 것처럼 흐리게 보였습니다. 이제 곡이 재생 중이어도 메뉴가 선명하게 열리고, 고른 출력으로 바로 바뀝니다.",
-      "downloadURL": "https://github.com/coymdd/lyricremote-releases/releases/download/v0.188/LyricRemote.ipa",
-      "size": 26668257,
+      "version": "0.189",
+      "versionDate": "2026-12-09T17:44:29+00:00",
+      "versionDescription": "- 예전에는 찾아지던 가사가 지금은 안 찾아지던 문제를 고쳤습니다. 이 기기에 저장된 Apple Music 외 가사 239곡을 지금 검색으로 다시 찾아 보며 원인을 확인했습니다.\n  - Kugou 검색이 이번 달부터 어떤 곡이든 결과를 돌려주지 않아, Kugou에서만 있던 가사가 사라졌습니다. 다른 Kugou 검색 주소로 옮겨 다시 찾습니다.\n  - 리마스터판이나 \"2024 ver.\" 표기만 다르고 길이가 같은 곡(3초 이내)의 가사를 다른 판으로 보고 버리던 문제를 고쳤습니다. 라이브·리믹스·연주판이나 길이가 다른 판은 지금처럼 걸러냅니다.\n- 저장되지 않은 곡에서 Apple Music 가사를 찾으면, 다른 가사 제공처의 검색이 끝나기를 기다리지 않고 바로 보여 줍니다.",
+      "downloadURL": "https://github.com/coymdd/lyricremote-releases/releases/download/v0.189/LyricRemote.ipa",
+      "size": 26675163,
       "minOSVersion": "17.0"
     }
   ],

@@ -19,6 +19,15 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "0.188",
+          "buildVersion": "188",
+          "date": "2026-12-09T11:53:31+00:00",
+          "localizedDescription": "- Mac TV Lab(Studio Mac)에 연결했을 때 볼륨바 오른쪽 출력 선택 메뉴(MOTU·Dirac Live·Mac)를 열면 메뉴 전체가 비활성화된 것처럼 흐리게 보였습니다. 이제 곡이 재생 중이어도 메뉴가 선명하게 열리고, 고른 출력으로 바로 바뀝니다.",
+          "downloadURL": "https://github.com/coymdd/lyricremote-releases/releases/download/v0.188/LyricRemote.ipa",
+          "size": 26668257,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.187",
           "buildVersion": "187",
           "date": "2026-12-09T09:55:50+00:00",
@@ -721,11 +730,11 @@
           "NSLocalNetworkUsageDescription": "Studio Mac에 연결하고 같은 Wi-Fi의 Google Cast 기기에 가사 화면을 표시하기 위해 로컬 네트워크를 사용합니다."
         }
       },
-      "version": "0.187",
-      "versionDate": "2026-12-09T09:55:50+00:00",
-      "versionDescription": "- 일본어 가사 특화 번역(PLaMo 2B)이 단어집 단어가 들어간 부분을 한 번 더 번역하느라 느렸습니다. 이제 단어집을 처음 번역에 함께 넣어 한 번만 번역하므로, 곡 전체 번역 시간이 절반 정도로 줄었습니다.\n- 일본어 가사 단어집에 실제 곡에서 자주 틀리던 단어 305개를 추가하고 뜻 5개를 고쳤습니다.",
-      "downloadURL": "https://github.com/coymdd/lyricremote-releases/releases/download/v0.187/LyricRemote.ipa",
-      "size": 26668911,
+      "version": "0.188",
+      "versionDate": "2026-12-09T11:53:31+00:00",
+      "versionDescription": "- Mac TV Lab(Studio Mac)에 연결했을 때 볼륨바 오른쪽 출력 선택 메뉴(MOTU·Dirac Live·Mac)를 열면 메뉴 전체가 비활성화된 것처럼 흐리게 보였습니다. 이제 곡이 재생 중이어도 메뉴가 선명하게 열리고, 고른 출력으로 바로 바뀝니다.",
+      "downloadURL": "https://github.com/coymdd/lyricremote-releases/releases/download/v0.188/LyricRemote.ipa",
+      "size": 26668257,
       "minOSVersion": "17.0"
     }
   ],

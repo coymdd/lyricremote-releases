@@ -19,6 +19,15 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "0.193",
+          "buildVersion": "193",
+          "date": "2026-12-11T15:15:31+00:00",
+          "localizedDescription": "- iPad·iPhone Duo 분할 화면(창 모드)에서 전체 화면 가사를 켜면 볼륨바가 위로 올라가던 문제를 고쳤습니다. 0.192에서는 분할 화면이 아닌 경우만 고쳐졌습니다. 이제 분할 화면에서도 전체 화면을 켜고 꺼도 볼륨바와 아래 버튼 줄이 같은 자리에 있습니다.\n- iPad Pro 13인치 분할 화면에서 볼륨바와 아래 버튼 줄 높이를 옆에 띄운 Music 앱에 맞췄습니다. 이전에는 11인치 기준 높이를 써서 볼륨바가 Music보다 약 13pt 낮았습니다.",
+          "downloadURL": "https://github.com/coymdd/lyricremote-releases/releases/download/v0.193/LyricRemote.ipa",
+          "size": 26681716,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.192",
           "buildVersion": "192",
           "date": "2026-12-11T14:56:25+00:00",
@@ -766,11 +775,11 @@
           "NSLocalNetworkUsageDescription": "Studio Mac에 연결하고 같은 Wi-Fi의 Google Cast 기기에 가사 화면을 표시하기 위해 로컬 네트워크를 사용합니다."
         }
       },
-      "version": "0.192",
-      "versionDate": "2026-12-11T14:56:25+00:00",
-      "versionDescription": "- 전체 화면 가사에서 Studio Mac 볼륨(MOTU·Dirac Live)이 남아 있을 때, 볼륨바가 일반 화면보다 위로 올라가던 문제를 고쳤습니다. 볼륨바와 버튼이 한 줄에 놓이는 낮은 화면(접은 iPhone Duo 가로 등)과 Music 옆 분할 화면에서 생기던 문제입니다. 이제 전체 화면을 켜고 꺼도 볼륨바가 같은 자리에 있습니다.",
-      "downloadURL": "https://github.com/coymdd/lyricremote-releases/releases/download/v0.192/LyricRemote.ipa",
-      "size": 26681414,
+      "version": "0.193",
+      "versionDate": "2026-12-11T15:15:31+00:00",
+      "versionDescription": "- iPad·iPhone Duo 분할 화면(창 모드)에서 전체 화면 가사를 켜면 볼륨바가 위로 올라가던 문제를 고쳤습니다. 0.192에서는 분할 화면이 아닌 경우만 고쳐졌습니다. 이제 분할 화면에서도 전체 화면을 켜고 꺼도 볼륨바와 아래 버튼 줄이 같은 자리에 있습니다.\n- iPad Pro 13인치 분할 화면에서 볼륨바와 아래 버튼 줄 높이를 옆에 띄운 Music 앱에 맞췄습니다. 이전에는 11인치 기준 높이를 써서 볼륨바가 Music보다 약 13pt 낮았습니다.",
+      "downloadURL": "https://github.com/coymdd/lyricremote-releases/releases/download/v0.193/LyricRemote.ipa",
+      "size": 26681716,
       "minOSVersion": "17.0"
     }
   ],

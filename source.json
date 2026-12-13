@@ -19,6 +19,15 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "0.194",
+          "buildVersion": "194",
+          "date": "2026-12-13T05:53:14+00:00",
+          "localizedDescription": "- 일본어 번역에서 몇몇 동사 표현(悴んで, 踊りあかそう 등)이 더 정확하게 번역됩니다. 일본어 곡은 처음 재생할 때 한 번 다시 번역됩니다.",
+          "downloadURL": "https://github.com/coymdd/lyricremote-releases/releases/download/v0.194/LyricRemote.ipa",
+          "size": 26682636,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.193",
           "buildVersion": "193",
           "date": "2026-12-11T15:15:31+00:00",
@@ -775,11 +784,11 @@
           "NSLocalNetworkUsageDescription": "Studio Mac에 연결하고 같은 Wi-Fi의 Google Cast 기기에 가사 화면을 표시하기 위해 로컬 네트워크를 사용합니다."
         }
       },
-      "version": "0.193",
-      "versionDate": "2026-12-11T15:15:31+00:00",
-      "versionDescription": "- iPad·iPhone Duo 분할 화면(창 모드)에서 전체 화면 가사를 켜면 볼륨바가 위로 올라가던 문제를 고쳤습니다. 0.192에서는 분할 화면이 아닌 경우만 고쳐졌습니다. 이제 분할 화면에서도 전체 화면을 켜고 꺼도 볼륨바와 아래 버튼 줄이 같은 자리에 있습니다.\n- iPad Pro 13인치 분할 화면에서 볼륨바와 아래 버튼 줄 높이를 옆에 띄운 Music 앱에 맞췄습니다. 이전에는 11인치 기준 높이를 써서 볼륨바가 Music보다 약 13pt 낮았습니다.",
-      "downloadURL": "https://github.com/coymdd/lyricremote-releases/releases/download/v0.193/LyricRemote.ipa",
-      "size": 26681716,
+      "version": "0.194",
+      "versionDate": "2026-12-13T05:53:14+00:00",
+      "versionDescription": "- 일본어 번역에서 몇몇 동사 표현(悴んで, 踊りあかそう 등)이 더 정확하게 번역됩니다. 일본어 곡은 처음 재생할 때 한 번 다시 번역됩니다.",
+      "downloadURL": "https://github.com/coymdd/lyricremote-releases/releases/download/v0.194/LyricRemote.ipa",
+      "size": 26682636,
       "minOSVersion": "17.0"
     }
   ],
